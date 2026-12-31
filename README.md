@@ -4,6 +4,8 @@
 
 **[下载 Windows x64 免费测试版](https://github.com/yli690156-eng/FormGather/releases/download/v0.1.0/FormGather-0.1.0-Windows-x64-Beta.zip)** · [使用教程](TUTORIAL.md) · [常见问题](FAQ.md) · [English](README_EN.md)
 
+创作者主页 · [下饭工具实验室 · 爱发电主页](https://afdian.com/a/XiafanTools)
+
 ## 用三份示例试一遍
 
 1. 将 ZIP 完整解压到可写文件夹。首次双击 `Setup.cmd`，从 PyPI 下载约 83 MB 的界面运行库并校验。看到 Ready 后运行 `FormGather.exe`。之后可以离线启动。
