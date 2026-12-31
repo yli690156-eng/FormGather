@@ -6,4 +6,4 @@ Windows x64 免费测试版，提供四种字段提取方式、逐份异常检�
 
 [快速上手](https://github.com/yli690156-eng/FormGather#readme) · [报告问题](https://github.com/yli690156-eng/FormGather/issues/new)
 
-SHA-256  `80a921d10c4742b1d8cc0a526fc7b7f603ca2c33764921b82213f1c53ff1900a`
+SHA-256  `e8260bf1e99e22814c4b0f859960c72057984a86297ea20544d22a3a1be1041d`
